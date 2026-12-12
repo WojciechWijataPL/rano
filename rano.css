@@ -1,0 +1,53 @@
+/* Rano — tylko to, czego nie ma w wyglad/lekki.css. Układ gazety: nagłówek, najważniejsze, rynki, spis, sekcje. */
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+.mast{padding:calc(env(safe-area-inset-top) + 22px) 20px 8px}
+.mast h1{font-size:44px;font-weight:900;letter-spacing:-2px;line-height:1;margin-bottom:14px}
+.mast h1 i{color:#ff6a00;font-style:normal}
+.dzien{display:flex;align-items:center;gap:8px;border-top:3px solid var(--text-main);border-bottom:1px solid var(--border);padding:10px 0}
+.dzien .data{flex:1;background:none;border:0;text-align:left;cursor:pointer;color:var(--text-main)}
+.dzien .data span{display:block;font-size:16px;font-weight:800;letter-spacing:-.3px;text-transform:capitalize}
+.dzien .data small{display:block;font-size:12px;color:var(--text-muted);font-weight:600;margin-top:2px}
+.nav{width:40px;height:40px;border-radius:12px;border:1px solid var(--border);background:var(--surface);font-size:22px;line-height:1;color:var(--text-main);cursor:pointer}
+.nav:disabled{opacity:.3}
+main{padding:8px 0 60px}
+.blok{margin:0 16px 22px}
+.nag{display:flex;align-items:baseline;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border-top:3px solid var(--text-main);padding-top:8px;margin-bottom:12px}
+.nag a{font-size:11px;letter-spacing:0;text-transform:none;color:var(--text-muted);text-decoration:none;font-weight:600}
+/* najważniejsze */
+.top{list-style:none;padding:0;counter-reset:t}
+.top li{counter-increment:t;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--border)}
+.top li:last-child{border:0}
+.top li::before{content:counter(t);flex:none;width:26px;font-size:22px;font-weight:900;color:#ff6a00;line-height:1.1}
+.top a{text-decoration:none;color:inherit;display:block}
+.top b{display:block;font-size:16px;line-height:1.3;font-weight:800;letter-spacing:-.2px}
+.top span{display:block;font-size:14px;line-height:1.4;color:#4b5563;margin-top:3px}
+/* spis */
+.spis a{display:flex;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text-main);font-weight:700;font-size:15px}
+.spis a:last-child{border:0}
+.spis a::after{content:"";flex:1;border-bottom:2px dotted #d1d5db;order:2;transform:translateY(-3px)}
+.spis em{order:3;font-style:normal;font-weight:800;color:var(--text-muted)}
+.spis a:active{color:#c2410c}
+/* rynki */
+.rynki{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rynki div{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 10px 9px}
+.rynki small{display:block;font-size:11px;font-weight:700;color:var(--text-muted)}
+.rynki b{display:block;font-size:16px;font-weight:800;letter-spacing:-.3px;margin-top:1px}
+.rynki i{font-style:normal;font-size:12px;font-weight:700}
+.rynki .p{color:#047857}.rynki .m{color:#be123c}
+.rynki-opis{font-size:14px;line-height:1.5;color:#374151;margin-top:12px}
+/* artykuły */
+.art{padding:14px 0 16px;border-bottom:1px solid var(--border)}
+.art:last-of-type{border:0}
+.art h3{font-size:18px;line-height:1.28;font-weight:800;letter-spacing:-.4px}
+.art.lead h3{font-size:23px;line-height:1.2;letter-spacing:-.7px}
+.art p{font-size:15px;line-height:1.55;color:#374151;margin-top:7px}
+.art .kick{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#c2410c;margin-bottom:4px}
+.zr{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.zr a{font-size:11.5px;font-weight:600;color:var(--text-muted);text-decoration:none;background:#f3f4f6;border-radius:9px;padding:3px 9px}
+.cisza{font-size:14px;color:var(--text-muted);padding:10px 0}
+.pusto,.koniec{text-align:center;color:var(--text-muted);padding:26px 20px;font-size:14px}
+.koniec{font-weight:700}
+.nota{text-align:center;color:#9ca3af;font-size:12px;padding:0 24px}
+.dzien-w{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--border);cursor:pointer;font-weight:600;text-transform:capitalize}
+.dzien-w:last-child{border:0}.dzien-w.on{color:#c2410c}

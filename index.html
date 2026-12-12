@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9fafb">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>Rano</title>
+<link rel="stylesheet" href="wyglad/lekki.css">
+<link rel="stylesheet" href="rano.css">
+</head>
+<body>
+<div id="app">
+  <header class="mast">
+    <h1>Rano<i>.</i></h1>
+    <div class="dzien">
+      <button class="nav" id="wstecz" aria-label="Poprzedni dzień">‹</button>
+      <button class="data" id="data"><span id="dataTxt">…</span><small id="meta"></small></button>
+      <button class="nav" id="dalej" aria-label="Następny dzień">›</button>
+    </div>
+  </header>
+  <main id="tresc"><p class="pusto">Ładuję…</p></main>
+</div>
+<div class="ov" id="ov" hidden><div class="mod"><div class="grab"></div><h2 class="ct-d">Wcześniejsze dni</h2><div id="dni"></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
